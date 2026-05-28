@@ -36,3 +36,45 @@
     transform: rotate(360deg);
   }
 }
+body {
+  background-color: #f5f2eb;
+  color: #0f0e0c;
+  font-family: 'Arial', sans-serif;
+}
+.header {
+  font-size: 18px;
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+  background-color: #e8e4d9;
+}
+.nav {
+  display: flex;
+  gap: 45px;
+}
+.nav a {
+  text-decoration: none;
+  color: #0f0e0c;
+}
+.nav-item {
+  padding: 5px 5px 0 5px;
+  transition: background-color 0.3s ease;
+  position: relative;
+  border-radius: 5px;
+}
+.underline {
+  bottom: -5px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  border-radius: 5px;
+  background-color: #0f0e0c;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+.nav-item:hover .underline {
+  transform: scaleX(1);
+}
+.nav-item:active {
+  background-color: #dcd8c9;
+}
